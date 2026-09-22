@@ -24,14 +24,6 @@ to pin a version. Run the same command again to update.
 
 Or build it yourself with `cargo install --git https://github.com/mikidev06/filc-tui`.
 
-## Releasing
-
-Push a version tag and GitHub Actions builds and publishes the binaries:
-
-```sh
-git tag v0.1.0 && git push origin v0.1.0
-```
-
 ## Keys
 
 | Key | Action |
